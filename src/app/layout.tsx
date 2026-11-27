@@ -123,7 +123,7 @@ const structuredData = {
         "Full Stack Developer & Growth Operator who has scaled two 0 to 1 products, one to 190k users. Creator of AlgoWars, Pods.ml and KiriX.",
       email: "yashagrawalrkt123@gmail.com",
       alumniOf: { "@type": "CollegeOrUniversity", name: "BITS Pilani" },
-      worksFor: { "@type": "Organization", name: "Omium (The Residency SF)" },
+      worksFor: { "@type": "Organization", name: "Twospoon" },
       knowsAbout: [
         "AlgoWars",
         "Pods.ml",
@@ -131,6 +131,7 @@ const structuredData = {
         "MegaLLM",
         "Matiks",
         "Omium",
+        "Twospoon",
         "Health Nivaran",
         "Scaler NSET",
         "React",

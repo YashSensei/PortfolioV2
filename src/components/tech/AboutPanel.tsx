@@ -36,7 +36,7 @@ function WhoamiCard() {
           <p className="text-sage">location ..... India</p>
           <p className="text-sage">studying ..... BITS Pilani (CS &apos;27)</p>
           <p className="text-sage">scaled ....... 2 products · 0→190k</p>
-          <p className="text-sage">now .......... Omium · The Residency SF&apos;26</p>
+          <p className="text-sage">now .......... Twospoon · SWE Intern</p>
           <p className="pt-2 text-cream/40">
             ${" "}
             <span className="animate-caret inline-block h-[1em] w-[0.5em] translate-y-0.5 bg-cream/70" />

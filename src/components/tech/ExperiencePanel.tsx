@@ -111,7 +111,7 @@ function JobPolaroid({ job, i }: { job: Commit; i: number }) {
 
 export default function ExperiencePanel({ index }: { index: number }) {
   return (
-    <Panel index={index} label="commits" variant="sage" width="176vw">
+    <Panel index={index} label="commits" variant="sage" width="210vw">
       <GhostText
         tone="cream"
         className="absolute left-6 top-[5%] text-[24vw] opacity-40 lg:text-[15vw]"
@@ -137,7 +137,7 @@ export default function ExperiencePanel({ index }: { index: number }) {
           </h2>
           <Reveal delay={0.15}>
             <p className="mt-6 font-grotesk text-lg leading-relaxed text-cream/80">
-              Four companies. Each one shipped something real to the main branch.
+              Five companies. Each one shipped something real to the main branch.
             </p>
           </Reveal>
         </div>
@@ -152,7 +152,7 @@ export default function ExperiencePanel({ index }: { index: number }) {
 
       {/* Commit timeline */}
       <CommitLine
-        segments={[{ message: "git log --oneline" }, { message: "4 commits · main" }]}
+        segments={[{ message: "git log --oneline" }, { message: "5 commits · main" }]}
         accent="cobalt"
         onDark
       />
